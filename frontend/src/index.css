@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Great+Vibes&family=Marcellus&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Serif+Kannada:wght@400;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Allura&family=Tangerine:wght@400;700&family=Marcellus&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Serif+Kannada:wght@400;600;700;800&family=Noto+Serif+Telugu:wght@400;600;700;800&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -28,7 +28,12 @@
 }
 
 .font-display { font-family: 'Cinzel', serif; }
-.font-script { font-family: 'Great Vibes', cursive; }
+.font-script { 
+  font-family: 'Allura', cursive; 
+  line-height: 1.3;
+  padding-top: 0.1em;
+  padding-bottom: 0.1em;
+}
 .font-label { font-family: 'Marcellus', serif; }
 .font-body { font-family: 'Cormorant Garamond', serif; }
 [data-lang="kn"] .font-display,
@@ -36,6 +41,12 @@
 [data-lang="kn"] .font-body,
 [data-lang="kn"] .font-kn { font-family: 'Noto Serif Kannada', 'Cormorant Garamond', serif; letter-spacing: 0; }
 [data-lang="kn"] .font-script { font-family: 'Noto Serif Kannada', serif; font-weight: 700; }
+
+[data-lang="te"] .font-display,
+[data-lang="te"] .font-label,
+[data-lang="te"] .font-body,
+[data-lang="te"] .font-kn { font-family: 'Noto Serif Telugu', 'Cormorant Garamond', serif; letter-spacing: 0; }
+[data-lang="te"] .font-script { font-family: 'Noto Serif Telugu', serif; font-weight: 700; }
 
 .paper-grain::before {
     content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .35; z-index: 0;

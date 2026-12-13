@@ -13,6 +13,7 @@ export const calendarLink = (title, start, end) =>
   `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(title)}&dates=${start}/${end}&location=${encodeURIComponent(VENUE_QUERY)}`;
 
 export const EVENT_TIMES = {
+  haldi: { start: "20270123T013000Z", end: "20270123T043000Z" }, // 7 AM - 10 AM IST
   reception: { start: "20270123T133000Z", end: "20270123T170000Z" },
   muhurtham: { start: "20270124T033000Z", end: "20270124T041500Z" },
 };

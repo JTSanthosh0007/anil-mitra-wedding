@@ -7,7 +7,7 @@ import { useLang, asset } from "@/lib/wedding";
 const ease = [0.22, 1, 0.36, 1];
 
 const Line = ({ children, delay, show, className = "" }) => (
-  <span className="block overflow-hidden px-[0.35em] pb-[0.12em]">
+  <span className="block overflow-hidden px-[0.5em] py-[0.15em]">
     <motion.span
       className={`block ${className}`}
       initial={{ y: "110%", rotate: 3 }}
@@ -60,10 +60,10 @@ export const Hero = ({ show }) => {
         <Line show={show} delay={d(0.6)} className="font-label mt-5 text-xs uppercase tracking-[0.35em] text-[#6B5646] sm:text-sm">{t.family}</Line>
         <Line show={show} delay={d(0.75)} className={`font-display font-bold text-[#80182A] ${kn ? "text-xl sm:text-3xl" : "text-2xl tracking-[0.12em] sm:text-4xl"}`}>{t.weddingInvitation}</Line>
         <GoldDivider className="my-4" />
-        <h1 data-testid="hero-couple-names" className="flex flex-col items-center">
-          <Line show={show} delay={d(0.95)} className={`font-script leading-[1.05] text-[#80182A] ${kn ? "text-5xl sm:text-6xl lg:text-7xl" : "text-7xl sm:text-8xl lg:text-[9rem]"}`}>{t.groomShort}</Line>
+        <h1 data-testid="hero-couple-names" className="flex flex-col items-center overflow-visible py-4">
+          <Line show={show} delay={d(0.95)} className={`font-script leading-[1.3] text-[#80182A] ${kn ? "text-5xl sm:text-6xl lg:text-7xl" : "text-7xl sm:text-8xl lg:text-[9rem]"}`}>{t.groomShort}</Line>
           <Line show={show} delay={d(1.15)} className="font-label text-sm uppercase tracking-[0.5em] text-[#C59B27]">{t.weds}</Line>
-          <Line show={show} delay={d(1.3)} className={`font-script leading-[1.05] text-[#80182A] ${kn ? "text-5xl sm:text-6xl lg:text-7xl" : "text-7xl sm:text-8xl lg:text-[9rem]"}`}>{t.brideShort}</Line>
+          <Line show={show} delay={d(1.3)} className={`font-script leading-[1.3] text-[#80182A] ${kn ? "text-5xl sm:text-6xl lg:text-7xl" : "text-7xl sm:text-8xl lg:text-[9rem]"}`}>{t.brideShort}</Line>
         </h1>
         <Line show={show} delay={d(1.55)} className="font-display mt-6 text-sm font-bold tracking-[0.2em] sm:text-lg"><span className="gold-text" data-testid="hero-date">{t.heroDate}</span></Line>
         <Line show={show} delay={d(1.7)} className="font-body mt-1 text-lg italic text-[#6B5646]">{t.heroPlace}</Line>
