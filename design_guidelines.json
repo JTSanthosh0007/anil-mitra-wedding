@@ -1,0 +1,268 @@
+{
+  "project_title": "South Indian Traditional Wedding Invitation - Anil & Mitra",
+  "app_type": "landing_page (single-page mobile-first invitation)",
+  "reference_site_analyzed": "https://myshaadhilink.in/invitation/traditional-invitation?to=Guest&demo=true",
+  "design_archetype": "Organic & Earthy / Traditional Indian Royal Temple Heritage",
+  "key_features_and_flows": [
+    "Envelope / Gate Opening Screen: Custom gold wax-seal and ornate gate overlay reading 'You are invited to the wedding of Anil & Mitra' with personalized recipient '?to=Guest' (fallback 'Dear Guest') and interactive 'Open Invitation' gold button that reveals the invitation and auto-starts background nadaswaram/shehnai music",
+    "Audio Soundtrack Controller: Floating persistent gold/maroon audio toggle pill with sound waves animation (play/pause royal Shehnai & Nadaswaram wedding instrumental, synth Web Audio fallback if audio asset unbuffered)",
+    "Bilingual Toggle (English / ಕನ್ನಡ): Persistent floating or header switcher allowing seamless instant translation of all names, ceremonies, titles, blessings, and dates without page reload",
+    "Hero Section: Auspicious '|| Sri Ganeshaya Namah ||' / '|| ಶ್ರೀ ಗಣೇಶಾಯ ನಮಃ ||', intricate Lord Ganesha golden icon, hanging marigold toran & mango leaf garland, temple gopuram illustration banner, regal royal maroon calligraphy names Chi. J.T. Anil & Chi.Kum.Sou. Mitra",
+    "Blessings & Lineage Section: Javalgere Thalepalli family heritage, detailed parents' names for groom (Smt. J.T. Saroja & Sri J.T. Ramanjineya Shetty) and bride (Smt. Bollu Kavitha & Sri Bollu Dhanunjaya Reddy) with qualifications B.Com (Interior Designer) and B.E.",
+    "Couple Showcase: Circular portrait frames wrapped in marigold wreaths and gold filigree with couple photos, bio snippet, and personal vows quote",
+    "Special Pet Feature (Tokyo the Dog): Dedicated charming golden card for pet dog Tokyo with picture and playful quote: 'My hooman is getting married, and I approve!'",
+    "Wedding Events Bento Cards: 1) Reception - Saturday 23rd January 2027 at 7:00 PM; 2) Muhurtham - Sunday 24th January 2027 at 9:00 AM - 9:45 AM (Kumbha Lagnam). Each card with date badge, time, dress code, calendar add link, and Google Maps direction button",
+    "Live Countdown Timer: Royal circular/card countdown clock (Days, Hours, Minutes, Seconds) ticking down to Muhurtham (Jan 24, 2027 09:00:00 IST)",
+    "When & Where + Interactive Map: M.R.K. A/C Function Hall, Radio Park, Near RTO Office, Hospet Road, Ballari, Karnataka with full interactive Google Maps iframe embed + one-click 'Open in Google Maps' button",
+    "RSVP Form: Name input, Guest count, Attendance selection ('Joyfully Accept' / 'Respectfully Decline'), Dietary preference, and Congratulations message with interactive toast confirmation (Sonner) and local persistence",
+    "Social Sharing & Utility Suite: WhatsApp share with pre-filled auspicious text invite, Copy Invitation Link with instant toast feedback, and Download/Add to Google & Apple Calendar (.ics generator)"
+  ],
+  "typography": {
+    "google_fonts_import": "https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Great+Vibes&family=Marcellus&family=Noto+Serif+Kannada:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap",
+    "font_families": {
+      "royal_heading": "'Cinzel', serif",
+      "calligraphy_names": "'Great Vibes', cursive",
+      "ceremonial_subheadings": "'Marcellus', serif",
+      "kannada": "'Noto Serif Kannada', serif",
+      "body": "'Plus Jakarta Sans', sans-serif"
+    },
+    "scale_rules": {
+      "h1_hero": "text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-[#7A1D2E]",
+      "script_couple_names": "font-['Great_Vibes'] text-4xl sm:text-5xl md:text-6xl text-[#8E1B32] drop-shadow-sm",
+      "h2_section": "text-2xl sm:text-3xl lg:text-4xl font-bold text-[#691B29] tracking-normal",
+      "h3_card_title": "text-xl sm:text-2xl font-semibold text-[#8E1B32]",
+      "body_text": "text-base sm:text-lg text-[#4A3B32] leading-relaxed",
+      "kannada_overrides": "Use 'font-kannada leading-loose tracking-wide' for seamless Kannada ligature rendering"
+    }
+  },
+  "colors": {
+    "palette_name": "Royal South Indian Temple Gold & Crimson Silk",
+    "tokens": {
+      "bg_base": "#FDFBF7",
+      "bg_paper_warm": "#FAF5EE",
+      "bg_card": "#FFFFFF",
+      "bg_card_alt": "#FBF6EF",
+      "primary_maroon": "#80182A",
+      "primary_crimson": "#9E1B32",
+      "primary_deep_wine": "#580E1C",
+      "gold_rich": "#C59B27",
+      "gold_accent": "#D4AF37",
+      "gold_subtle": "#E8D8A6",
+      "gold_border": "#D8B26E",
+      "marigold_orange": "#E67E22",
+      "marigold_yellow": "#F39C12",
+      "temple_terracotta": "#C0392B",
+      "leaf_green": "#276749",
+      "text_main": "#3D2B1F",
+      "text_muted": "#7C6A59",
+      "border_ornate": "rgba(212, 175, 55, 0.35)"
+    },
+    "gradients": {
+      "gold_foil": "linear-gradient(135deg, #ECC94B 0%, #D4AF37 50%, #B7791F 100%)",
+      "maroon_velvet": "linear-gradient(135deg, #80182A 0%, #580E1C 100%)",
+      "garland_ribbon": "linear-gradient(90deg, #E67E22 0%, #F1C40F 50%, #E67E22 100%)",
+      "card_subtle_glow": "linear-gradient(180deg, #FFFFFF 0%, #FAF6F0 100%)"
+    }
+  },
+  "image_urls": {
+    "couple_portrait_primary": "https://images.unsplash.com/photo-1754782921180-674165dec130?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHw0fHxpbmRpYW4lMjB3ZWRkaW5nJTIwaW52aXRhdGlvbiUyMGNvdXBsZXxlbnwwfHx8fDE3OTY5MjEzMjd8MA&ixlib=rb-4.1.0&q=85",
+    "couple_portrait_secondary": "https://images.unsplash.com/photo-1733759414886-6b3a5423ceb3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjB3ZWRkaW5nJTIwaW52aXRhdGlvbiUyMGNvdXBsZXxlbnwwfHx8fDE3OTY5MjEzMjd8MA&ixlib=rb-4.1.0&q=85",
+    "groom_solo_style": "https://images.unsplash.com/photo-1640953146604-2596432ee1eb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwzfHxpbmRpYW4lMjB3ZWRkaW5nJTIwaW52aXRhdGlvbiUyMGNvdXBsZXxlbnwwfHx8fDE3OTY5MjEzMjd8MA&ixlib=rb-4.1.0&q=85",
+    "bride_solo_style": "https://images.unsplash.com/photo-1583878544470-6279e18a3947?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwyfHxpbmRpYW4lMjB3ZWRkaW5nJTIwaW52aXRhdGlvbiUyMGNvdXBsZXxlbnwwfHx8fDE3OTY5MjEzMjd8MA&ixlib=rb-4.1.0&q=85",
+    "pet_tokyo_dog": "https://images.unsplash.com/photo-1695711453545-0b33b06df225?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzB8MHwxfHNlYXJjaHwyfHxjdXRlJTIwZG9nJTIwd2VkZGluZ3xlbnwwfHx8fDE3OTY5MjEzMzB8MA&ixlib=rb-4.1.0&q=85",
+    "marigold_floral_ambiance": "https://images.unsplash.com/photo-1744804298565-a25360f791ec?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NDh8MHwxfHNlYXJjaHw0fHxtYXJpZ29sZCUyMGdhcmxhbmQlMjBpbmRpYW4lMjB3ZWRkaW5nfGVufDB8fHx8MTc5NjkyMTMzM3ww&ixlib=rb-4.1.0&q=85",
+    "ceremony_stage_ambiance": "https://images.unsplash.com/photo-1764286954620-28029fbae9b6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NDh8MHwxfHNlYXJjaHwxfHxtYXJpZ29sZCUyMGdhcmxhbmQlMjBpbmRpYW4lMjB3ZWRkaW5nfGVufDB8fHx8MTc5NjkyMTMzM3ww&ixlib=rb-4.1.0&q=85",
+    "audio_shehnai_track": "https://cdn.pixabay.com/download/audio/2022/03/15/audio_c8c8a73222.mp3?filename=indian-traditional-instrumental-music-flute-and-sitar-10651.mp3"
+  },
+  "ornamental_svg_assets": {
+    "lord_ganesha": "Gold embossed Lord Ganesha SVG with modak and lotus motif",
+    "marigold_toran": "Repeating South Indian mango leaf & marigold garland (orange & yellow blossom bells) SVG along the top header",
+    "gold_mandala_divider": "Symmetrical Indian wedding motif divider with central lotus and paisley flares",
+    "temple_gopuram": "Architectural silhouette of South Indian temple tower in gold foil stroke",
+    "twin_elephants": "Caparisoned royal temple elephants holding garlands facing each other",
+    "kalash_pot": "Coconut with mango leaves atop brass pot symbolizing auspicious beginnings",
+    "wax_seal_stamp": "Circular gold/maroon wax seal with monogram 'A & M'"
+  },
+  "bilingual_content_dictionary": {
+    "en": {
+      "shloka": "|| Sri Ganeshaya Namah ||",
+      "invitation_opening": "You are invited to the wedding of",
+      "open_invitation_btn": "Open Invitation",
+      "family_heading": "Javalgere Thalepalli Family's Wedding Invitation",
+      "blessing_quote": "Two souls, one sacred vow, surrounded by love and heritage.",
+      "invitation_lead": "Together with the blessings of our beloved family & ancestors, we cordially invite you to celebrate the wedding ceremony of",
+      "groom_title": "Chi. J.T. Anil",
+      "groom_qual": "B.Com. (Interior Designer)",
+      "groom_parents": "Elder son of Smt. J.T. Saroja & Sri J.T. Ramanjineya Shetty",
+      "bride_title": "Chi.Kum.Sou. Mitra",
+      "bride_qual": "B.E.",
+      "bride_parents": "Only daughter of Smt. Bollu Kavitha & Sri Bollu Dhanunjaya Reddy",
+      "reception_title": "Grand Reception",
+      "reception_date": "Saturday, 23rd January 2027",
+      "reception_time": "7:00 PM Onwards",
+      "muhurtham_title": "Subha Muhurtham",
+      "muhurtham_date": "Sunday, 24th January 2027",
+      "muhurtham_time": "9:00 AM – 9:45 AM (Kumbha Lagnam)",
+      "venue_heading": "When & Where",
+      "venue_name": "M.R.K. A/C Function Hall",
+      "venue_address": "Radio Park, Near RTO Office, Hospet Road, Ballari, Karnataka",
+      "tokyo_headline": "Special Wedding Blessing from Tokyo",
+      "tokyo_quote": "My hooman is getting married, and I approve!",
+      "tokyo_subtitle": "Chief Happiness Officer & Ring Bearer",
+      "countdown_title": "Counting Down To The Sacred Muhurtham",
+      "days": "Days",
+      "hours": "Hours",
+      "minutes": "Minutes",
+      "seconds": "Seconds",
+      "rsvp_heading": "Will You Bless Us With Your Presence?",
+      "rsvp_sub": "Please RSVP by 10th January 2027 to help us welcome you warmly",
+      "name_label": "Your Full Name",
+      "guests_label": "Number of Guests",
+      "attendance_yes": "Joyfully Accept",
+      "attendance_no": "Regretfully Decline",
+      "message_label": "Blessings / Message for the Couple",
+      "submit_rsvp": "Confirm RSVP",
+      "share_heading": "Share This Auspicious Joy",
+      "share_whatsapp": "Share on WhatsApp",
+      "copy_link": "Copy Invitation Link",
+      "add_calendar": "Add to Calendar",
+      "get_directions": "Get Directions on Google Maps"
+    },
+    "kn": {
+      "shloka": "|| ಶ್ರೀ ಗಣೇಶಾಯ ನಮಃ ||",
+      "invitation_opening": "ವಿವಾಹ ಮಹೋತ್ಸವದ ಶುಭ ಆಮಂತ್ರಣ ಪತ್ರಿಕೆ",
+      "open_invitation_btn": "ಆಮಂತ್ರಣ ತೆರೆಯಿರಿ",
+      "family_heading": "ಜವಳಗೇರೆ ತಾಳೆಪಳ್ಳಿ ಕುಟುಂಬದ ಶುಭ ವಿವಾಹ ಆಮಂತ್ರಣ",
+      "blessing_quote": "ಎರಡು ಮನಸುಗಳ ಸಪ್ತಪದಿ ಬಂಧನ, ಗುರು-ಹಿರಿಯರ ಆಶೀರ್ವಾದದೊಂದಿಗೆ.",
+      "invitation_lead": "ನಮ್ಮ ಸಮಸ್ತ ಹಿರಿಯರ ಹಾಗೂ ಕುಲದೇವರ ಆಶೀರ್ವಾದದೊಂದಿಗೆ ತಮಗೆಲ್ಲರಿಗೂ ಪ್ರೀತಿಪೂರ್ವಕವಾಗಿ ಆಮಂತ್ರಿಸುತ್ತಿದ್ದೇವೆ",
+      "groom_title": "ಚಿ|| ಜೆ.ಟಿ. ಅನಿಲ್",
+      "groom_qual": "ಬಿ.ಕಾಂ. (ಇಂಟೀರಿಯರ್ ಡಿಸೈನರ್)",
+      "groom_parents": "ಶ್ರೀಮತಿ ಜೆ.ಟಿ. ಸರೋಜ ಮತ್ತು ಶ್ರೀ ಜೆ.ಟಿ. ರಾಮಾಂಜನೇಯ ಶೆಟ್ಟಿ ಇವರ ಜ್ಯೇಷ್ಠ ಸುಪುತ್ರ",
+      "bride_title": "ಚಿ.ಕುಂ.ಸೌ|| ಮಿತ್ರ",
+      "bride_qual": "ಬಿ.ಇ.",
+      "bride_parents": "ಶ್ರೀಮತಿ ಬೊಳ್ಳು ಕವಿತಾ ಮತ್ತು ಶ್ರೀ ಬೊಳ್ಳು ಧನುಂಜಯ ರೆಡ್ಡಿ ಇವರ ಏಕೈಕ ಸುಪುತ್ರಿ",
+      "reception_title": "ಪ್ರಿಯ ಸಂಭ್ರಮ / ಆರತಕ್ಷತೆ (ರಿಸೆಪ್ಷನ್)",
+      "reception_date": "ಶನಿವಾರ, 23 ಜನವರಿ 2027",
+      "reception_time": "ಸಂಜೆ 7:00 ಗಂಟೆಗೆ ಪ್ರಾರಂಭ",
+      "muhurtham_title": "ಶುಭ ಮುಹೂರ್ತ",
+      "muhurtham_date": "ಭಾನುವಾರ, 24 ಜನವರಿ 2027",
+      "muhurtham_time": "ಬೆಳಿಗ್ಗೆ 9:00 ರಿಂದ 9:45 (ಕುಂಭ ಲಗ್ನ)",
+      "venue_heading": "ಶುಭ ವಿವಾಹ ಸ್ಥಳ",
+      "venue_name": "ಎಂ.ಆರ್.ಕೆ. ಎ/ಸಿ ಫಂಕ್ಷನ್ ಹಾಲ್",
+      "venue_address": "ರೇಡಿಯೋ ಪಾರ್ಕ್, ಆರ್.ಟಿ.ಓ ಕಛೇರಿ ಹತ್ತಿರ, ಹೊಸಪೇಟೆ ರಸ್ತೆ, ಬಳ್ಳಾರಿ, ಕರ್ನಾಟಕ",
+      "tokyo_headline": "ಟೋಕಿಯೋ ಕಡೆಯಿಂದ ವಿಶೇಷ ಶುಭಾಶಯಗಳು",
+      "tokyo_quote": "ನನ್ನ ಪ್ರೀತಿಯ ಹ್ಯೂಮನ್ ಮದುವೆಯಾಗುತ್ತಿದ್ದಾನೆ, ನಾನು ಸಂಪೂರ್ಣ ಸಮ್ಮತಿ ಸೂಚಿಸುತ್ತೇನೆ!",
+      "tokyo_subtitle": "ಆಪ್ತ ಮಿತ್ರ ಮತ್ತು ಸಂತೋಷದ ರಾಯಭಾರಿ",
+      "countdown_title": "ಶುಭ ಮುಹೂರ್ತಕ್ಕೆ ಕಾಯುತ್ತಿರುವ ಸಮಯ",
+      "days": "ದಿನಗಳು",
+      "hours": "ಗಂಟೆಗಳು",
+      "minutes": "ನಿಮಿಷಗಳು",
+      "seconds": "ಸೆಕೆಂಡುಗಳು",
+      "rsvp_heading": "ತಮ್ಮ ಶುಭಾಗಮನವನ್ನು ದೃಢೀಕರಿಸಿ",
+      "rsvp_sub": "ದಯವಿಟ್ಟು ಜನವರಿ 10 ರೊಳಗೆ ನಿಮ್ಮ ಆಗಮನವನ್ನು ತಿಳಿಸಿ",
+      "name_label": "ತಮ್ಮ ಪೂರ್ಣ ಹೆಸರು",
+      "guests_label": "ಅತಿಥಿಗಳ ಸಂಖ್ಯೆ",
+      "attendance_yes": "ಖಂಡಿತವಾಗಿಯೂ ಬರುತ್ತೇವೆ",
+      "attendance_no": "ಕ್ಷಮಿಸಿ, ಬರಲಾಗುತ್ತಿಲ್ಲ",
+      "message_label": "ವರ-ವಧುವಿಗೆ ತಮ್ಮ ಹಾರೈಕೆಗಳು",
+      "submit_rsvp": "ಆಗಮನ ದೃಢೀಕರಿಸಿ",
+      "share_heading": "ಈ ಶುಭ ಸಮಾಚಾರವನ್ನು ಹಂಚಿಕೊಳ್ಳಿ",
+      "share_whatsapp": "ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ಹಂಚಿ",
+      "copy_link": "ಲಿಂಕ್ ನಕಲಿಸಿ",
+      "add_calendar": "ಕ್ಯಾಲೆಂಡರ್‌ಗೆ ಸೇರಿಸಿ",
+      "get_directions": "ಗೂಗಲ್ ಮ್ಯಾಪ್ ಮಾರ್ಗ"
+    }
+  },
+  "component_architecture": {
+    "main_app_path": "/app/frontend/src/App.js",
+    "subcomponents": [
+      {
+        "name": "OpeningEnvelopeModal",
+        "description": "Full-screen ceremonial gate with folding royal doors, gold foil lock, recipient badge (?to= URL query parameter), and 'Open Invitation' button. On click, plays gentle shehnai audio and triggers a smooth unfold animation."
+      },
+      {
+        "name": "FloatingAudioControls",
+        "description": "Top-right sticky badge showing music equalizer bars when playing with easy mute/unmute control."
+      },
+      {
+        "name": "LanguageSwitcher",
+        "description": "Top-left floating toggle with English / ಕನ್ನಡ buttons styled in gold foil and deep maroon."
+      },
+      {
+        "name": "GarlandToranHeader",
+        "description": "Decorative hanging South Indian marigold blossoms and green mango leaves toran spanning the top with subtle swaying animation."
+      },
+      {
+        "name": "HeroInvitationHeader",
+        "description": "Lord Ganesha motif, Shloka text, ornate gold divider, couple names in royal calligraphy font, and family invitation statement."
+      },
+      {
+        "name": "CoupleLineageSection",
+        "description": "Twin symmetrical gold-bordered royal arches showing groom and bride with their photos, degrees, parents' lineages, and blessings."
+      },
+      {
+        "name": "PetTokyoSpecialCard",
+        "description": "Charming golden card for Tokyo the Dog with image, paws badge, and playful quote: 'My hooman is getting married, and I approve!'."
+      },
+      {
+        "name": "EventsTimelineBento",
+        "description": "Cards for Grand Reception (Jan 23, 7pm) and Subha Muhurtham (Jan 24, 9:00-9:45am Kumbha Lagnam) with add to calendar, dress suggestions, and venue tags."
+      },
+      {
+        "name": "LiveCountdownClock",
+        "description": "Real-time tick countdown to Jan 24, 2027 09:00:00 IST with glowing gold circular rings."
+      },
+      {
+        "name": "VenueMapSection",
+        "description": "M.R.K. A/C Function Hall Ballari with address, landmarks (Near RTO, Radio Park, Hospet Road), Google Map iframe, and direct navigation button."
+      },
+      {
+        "name": "RsvpFormSection",
+        "description": "Interactive RSVP form submitting to Sonner toasts with attendance count, wishes, and guest names."
+      },
+      {
+        "name": "ShareInvitationSection",
+        "description": "One-click WhatsApp share with pre-encoded auspicious message, calendar export, and copy-to-clipboard button with toast feedback."
+      }
+    ]
+  },
+  "google_maps_embed_url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3856.8817296062145!2d76.90691507590825!3d15.143714985392061!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bb713919e9514f7%3A0x6b4ef8d6168e9803!2sM.R.K.%20A%2FC%20Function%20Hall!5e0!3m2!1sen!2sin!4v1711200000000!5m2!1sen!2sin",
+  "google_maps_directions_url": "https://maps.google.com/?q=MRK+AC+Function+Hall+Radio+Park+Hospet+Road+Ballari",
+  "test_ids": {
+    "open_invitation_btn": "open-invitation-btn",
+    "opening_screen_overlay": "opening-screen-overlay",
+    "guest_name_display": "guest-name-display",
+    "lang_toggle_en": "lang-toggle-en",
+    "lang_toggle_kn": "lang-toggle-kn",
+    "audio_toggle_btn": "audio-toggle-btn",
+    "hero_groom_name": "hero-groom-name",
+    "hero_bride_name": "hero-bride-name",
+    "event_reception_card": "event-reception-card",
+    "event_muhurtham_card": "event-muhurtham-card",
+    "tokyo_pet_card": "tokyo-pet-card",
+    "countdown_days": "countdown-days",
+    "countdown_hours": "countdown-hours",
+    "countdown_minutes": "countdown-minutes",
+    "countdown_seconds": "countdown-seconds",
+    "venue_address_box": "venue-address-box",
+    "map_directions_link": "map-directions-link",
+    "rsvp_name_input": "rsvp-name-input",
+    "rsvp_guests_select": "rsvp-guests-select",
+    "rsvp_attend_yes": "rsvp-attend-yes",
+    "rsvp_attend_no": "rsvp-attend-no",
+    "rsvp_message_input": "rsvp-message-input",
+    "rsvp_submit_btn": "rsvp-submit-btn",
+    "share_whatsapp_btn": "share-whatsapp-btn",
+    "share_copy_btn": "share-copy-btn",
+    "add_calendar_btn": "add-calendar-btn"
+  },
+  "instructions_to_main_agent": [
+    "Install Google Fonts link or @import in index.css for Cinzel, Great Vibes, Marcellus, and Noto Serif Kannada immediately so both scripts render with royal typography.",
+    "Parse '?to=' from window.location.search with default fallback to 'Dear Guest'. Support '?demo=true' gracefully without breaking.",
+    "Implement the Envelope/Gate opening experience. When clicked, play audio seamlessly and animate the gate opening with Framer Motion (scale/fade out) and reveal the invitation page.",
+    "Ensure Web Audio API synthesizes a soft harmonium/tambura drone fallback if the external mp3 link is delayed or blocked by browser CORS/autoplay policies, ensuring zero silence.",
+    "Bilingual support is fully reactive. Clicking Kannada switches all texts, dates, family details, and shlokas instantaneously without resetting scroll position.",
+    "All elements must use the required data-testid tags defined above to support testing seamlessly.",
+    "Ensure the mobile experience is pristine: keep max-width of cards constrained, make buttons touch-friendly with minimum 44px tap targets, and ensure marigold toran does not obstruct the top navigation."
+  ]
+}
