@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/anil-mitra-wedding/static/css/main.b07fb531.css",
-    "main.js": "/anil-mitra-wedding/static/js/main.721d2170.js",
+    "main.js": "/anil-mitra-wedding/static/js/main.8731a0a7.js",
     "index.html": "/anil-mitra-wedding/index.html",
     "main.b07fb531.css.map": "/anil-mitra-wedding/static/css/main.b07fb531.css.map",
-    "main.721d2170.js.map": "/anil-mitra-wedding/static/js/main.721d2170.js.map"
+    "main.8731a0a7.js.map": "/anil-mitra-wedding/static/js/main.8731a0a7.js.map"
   },
   "entrypoints": [
     "static/css/main.b07fb531.css",
-    "static/js/main.721d2170.js"
+    "static/js/main.8731a0a7.js"
   ]
 }
